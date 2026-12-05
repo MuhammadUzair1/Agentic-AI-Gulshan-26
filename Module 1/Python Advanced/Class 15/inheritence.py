@@ -528,52 +528,6 @@ total = sum(shape.area() for shape in shapes)
 print('Total area of all shapes:', round(total, 2))
 
 
-# --------------------------------------------------------------
-# Example 3: Online Store Products
-# --------------------------------------------------------------
-
-class Product:
-    def __init__(self, name, price):
-        self.name = name
-        self.price = price
-
-    def final_price(self):
-        return self.price
-
-    def __str__(self):
-        return f'{self.name:<12} Rs. {self.final_price()}'
-
-
-class DiscountedProduct(Product):
-    def __init__(self, name, price, discount_percent):
-        super().__init__(name, price)
-        self.discount_percent = discount_percent
-
-    def final_price(self):
-        return self.price - (self.price * self.discount_percent / 100)
-
-
-class ImportedProduct(Product):
-    def __init__(self, name, price, tax_percent=17):
-        super().__init__(name, price)
-        self.tax_percent = tax_percent
-
-    def final_price(self):
-        return self.price + (self.price * self.tax_percent / 100)
-
-
-print('\n' + '=' * 20, '10.3 Online Store', '=' * 20)
-cart = [
-    Product('Notebook', 200),
-    DiscountedProduct('Shoes', 5000, 20),
-    ImportedProduct('Headphones', 10000),
-]
-for item in cart:
-    print(item)         # __str__ is inherited, final_price() is overridden
-
-print('Cart total: Rs.', sum(item.final_price() for item in cart))
-
-
 # ==============================================================
 # 11. COMMON MISTAKES
 # ==============================================================
