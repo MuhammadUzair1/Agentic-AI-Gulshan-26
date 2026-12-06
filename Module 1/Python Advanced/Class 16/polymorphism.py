@@ -86,3 +86,28 @@ for item in cart:
     print(item)         # __str__ is inherited, final_price() is overridden
 
 print('Cart total: Rs.', sum(item.final_price() for item in cart))
+
+
+
+class employee:
+    def __init__(self) -> None:
+        self.role = "Employee"
+
+    def describe(self):
+        print("Role is:", self.role)
+
+class manager(employee):
+    def __init__(self) -> None:
+        super().__init__()
+        self.role = "Manager"
+
+    def describe(self):
+        print('Role is:', self.role)
+
+
+e1 = employee()
+e2 = manager()
+e1.describe()
+e2.describe()
+
+
