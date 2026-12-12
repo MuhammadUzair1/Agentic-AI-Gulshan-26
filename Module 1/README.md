@@ -7,10 +7,10 @@
 ## 🧩 What We'll Cover
 
 ### Part A: Python 🐍
-| Topic | What you'll learn |
-|---|---|
-| Python Basics I & II | Variables, input/output, data types, conditions, loops, functions |
-| Advanced Python I & II | Writing cleaner, more powerful code for real projects |
+| Topic | Classes | What you'll learn |
+|---|---|---|
+| [Python Basics](Python%20Basic/) | 1–13 | Variables, data types, strings, lists, tuples, dictionaries, sets, conditions, loops, functions, lambdas, decorators, modules, dates, JSON, error handling, files, virtual environments |
+| [Python Advanced](Python%20Advanced/) | 14–17 | **Object Oriented Programming:** classes & objects, inheritance, polymorphism, encapsulation (the 4 pillars of OOP) |
 
 ### Part B: AI, Automation & Agents 🤖
 | Topic | What you'll learn |
@@ -29,6 +29,7 @@
 ## 🎯 By the End of This Module, You Will Be Able To
 
 - ✅ Write and run Python programs with confidence
+- ✅ Design your own classes and use the 4 pillars of OOP
 - ✅ Automate tasks with n8n workflows
 - ✅ Write effective prompts and give AI the right context
 - ✅ Use Claude Code to build faster
@@ -40,6 +41,7 @@
 
 | Folder | Contents |
 |---|---|
-| [Python Basic](Python%20Basic/) | Setup guide + Python class code |
+| [Python Basic](Python%20Basic/) | Setup guide + Python Basics class code (Classes 1–13) |
+| [Python Advanced](Python%20Advanced/) | Object Oriented Programming class code (Classes 14–17) |
 
 *(More folders will be added as the module progresses.)*
