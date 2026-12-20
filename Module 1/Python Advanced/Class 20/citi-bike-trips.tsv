@@ -1,0 +1,21 @@
+tripduration	starttime	stoptime	start_station	end_station	bikeid	usertype
+364	2023-05-01 00:00:10	2023-05-01 00:06:14	W 21 St & 6 Ave	W 15 St & 7 Ave	19542	Subscriber
+457	2023-05-01 00:01:22	2023-05-01 00:08:59	E 17 St & Broadway	W 20 St & 8 Ave	25321	Subscriber
+182	2023-05-01 00:02:45	2023-05-01 00:05:47	Lafayette St & E 8 St	St Marks Pl & 2 Ave	14782	Customer
+924	2023-05-01 00:05:10	2023-05-01 00:20:34	Greenwich St & W Houston St	Allen St & Hester St	31294	Subscriber
+531	2023-05-01 00:06:33	2023-05-01 00:15:24	W 41 St & 8 Ave	W 33 St & 7 Ave	22019	Subscriber
+215	2023-05-01 00:08:12	2023-05-01 00:11:47	Bank St & Washington St	West St & Liberty St	28451	Subscriber
+789	2023-05-01 00:10:44	2023-05-01 00:23:53	E 24 St & Park Ave S	E 2 St & Avenue C	19832	Subscriber
+342	2023-05-01 00:12:05	2023-05-01 00:17:47	Broadway & W 24 St	11 Ave & W 27 St	30211	Customer
+124	2023-05-01 00:13:30	2023-05-01 00:15:34	E 10 St & Avenue A	E 12 St & Avenue C	21043	Subscriber
+654	2023-05-01 00:15:55	2023-05-01 00:26:49	W 13 St & 5 Ave	W 25 St & 6 Ave	24910	Subscriber
+821	2023-05-01 00:18:22	2023-05-01 00:32:03	Pike St & Monroe St	Canal St & Rutgers St	17542	Customer
+312	2023-05-01 00:20:10	2023-05-01 00:25:22	W 31 St & 7 Ave	W 26 St & 8 Ave	26781	Subscriber
+444	2023-05-01 00:22:45	2023-05-01 00:30:09	Central Park West & W 72 St	Columbus Ave & W 72 St	32104	Subscriber
+567	2023-05-01 00:25:33	2023-05-01 00:35:00	MacDougal St & Washington Sq	6 Ave & W 33 St	18432	Subscriber
+289	2023-05-01 00:28:12	2023-05-01 00:33:01	E 47 St & 2 Ave	E 52 St & 2 Ave	29543	Subscriber
+712	2023-05-01 00:30:55	2023-05-01 00:42:47	W 52 St & 11 Ave	W 42 St & 8 Ave	20129	Customer
+156	2023-05-01 00:32:44	2023-05-01 00:35:20	E 7 St & Avenue A	First Ave & E 13 St	31045	Subscriber
+934	2023-05-01 00:35:10	2023-05-01 00:50:44	University Pl & E 14 St	Mercer St & Bleecker St	19821	Subscriber
+421	2023-05-01 00:38:22	2023-05-01 00:45:23	W 16 St & 8 Ave	W 22 St & 10 Ave	25432	Subscriber
+678	2023-05-01 00:41:05	2023-05-01 00:52:23	Lafayette St & Jersey St	Grand St & Elizabeth St	16782	Subscriber
