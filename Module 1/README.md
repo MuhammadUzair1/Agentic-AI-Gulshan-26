@@ -10,7 +10,7 @@
 | Topic | Classes | What you'll learn |
 |---|---|---|
 | [Python Basics](Python%20Basic/) | 1–13 | Variables, data types, strings, lists, tuples, dictionaries, sets, conditions, loops, functions, lambdas, decorators, modules, dates, JSON, error handling, files, virtual environments |
-| [Python Advanced](Python%20Advanced/) | 14–17 | **Object Oriented Programming:** classes & objects, inheritance, polymorphism, encapsulation (the 4 pillars of OOP) |
+| [Python Advanced](Python%20Advanced/) | 14–22 | **Object Oriented Programming:** classes & objects, inheritance, polymorphism, encapsulation (the 4 pillars of OOP) · **Data Analysis:** NumPy, pandas (cleaning, dates, joins, groupby, pivot, melt), matplotlib & seaborn charts |
 
 ### Part B: AI, Automation & Agents 🤖
 | Topic | What you'll learn |
@@ -42,6 +42,6 @@
 | Folder | Contents |
 |---|---|
 | [Python Basic](Python%20Basic/) | Setup guide + Python Basics class code (Classes 1–13) |
-| [Python Advanced](Python%20Advanced/) | Object Oriented Programming class code (Classes 14–17) |
+| [Python Advanced](Python%20Advanced/) | OOP and Data Analysis class code (Classes 14–22) + datasets |
 
 *(More folders will be added as the module progresses.)*

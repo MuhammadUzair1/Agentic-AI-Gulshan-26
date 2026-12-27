@@ -1,6 +1,11 @@
-# 🚀 Python Advanced: Object Oriented Programming (OOP)
+# 🚀 Python Advanced: OOP & Data Analysis
 
-Welcome to **Python Advanced**! In Python Basics you learned to store data in variables, lists and dictionaries, and to write functions that work on that data. Now you'll learn to **combine data and functions into objects**. This is how real-world software is built, including the AI agents we'll create later in this course. 🤖
+Welcome to **Python Advanced**! This section has two parts:
+
+| Part | Classes | What you'll learn |
+|---|---|---|
+| 🏛️ **Object Oriented Programming** | 14–17 | Combine data and functions into **objects**. This is how real-world software is built, including the AI agents we'll create later in this course. 🤖 |
+| 📊 **Data Analysis** | 18–22 | Load, clean, join, summarise and **visualise** real data with **NumPy**, **pandas**, **matplotlib** and **seaborn** |
 
 ---
 
@@ -69,8 +74,19 @@ Run the file and read the output alongside the code.
 | **Class 15:** Inheritance | Parent & child classes, `super().__init__()`, Child's own methods, Method overriding, Extending with `super()`, Single / Multilevel / Hierarchical / Multiple inheritance, MRO, Bank account & Shapes examples | [inheritence.py](Class%2015/inheritence.py) |
 | **Class 16:** Polymorphism | Built-in polymorphism (`len`, `+`), Duck typing, Overriding, Parent calling the child's method, Operator overloading (`__add__`, `__len__`, `__eq__`, `__gt__`), `NotImplementedError`, 🤖 Tools for an AI agent, Method overloading the Python way | [polymorphism.py](Class%2016/polymorphism.py) |
 | **Class 17:** Encapsulation | Public / `_protected` / `__private`, Name mangling, Getters & setters, Private methods, `@property` & setters, Read-only properties, Bank account & Report card examples, The 4 pillars | [encapsulation.py](Class%2017/encapsulation.py) |
+| **Class 18:** Computing with NumPy 📓 | Python lists → NumPy arrays, Operating on arrays, Why arrays are faster, Multi-dimensional arrays, Reading climate data from a file, Arithmetic & broadcasting, Indexing & slicing, Other ways to create arrays | [Computing with Numpy.ipynb](Class%2018/Computing%20with%20Numpy.ipynb) |
+| **Class 19:** DataFrames in Pandas 📓 | Series, DataFrame from a dictionary, `read_csv()`, `shape` / `info()` / `describe()`, Selecting columns, `loc[]` & `iloc[]`, Filtering (`&`, `\|`, `~`, `isin`), Sorting, New / renamed / dropped columns, `value_counts()`, `to_csv()` (🌸 Iris data) | [dataframe in pandas.ipynb](Class%2019/dataframe%20in%20pandas.ipynb) |
+| **Class 20:** Cleaning Data & Dates 📓 | TSV files, `pd.to_datetime()`, the `.dt` accessor, Date maths, Missing values (`isna`, `dropna`, `fillna`), Fixing typos with `replace()`, `.str` methods, ⚠️ "Spot the mistake" with `fillna`, Labelling with `apply()` (🚲 Citi Bike + 💰 Loan data) | [advanced pandas.ipynb](Class%2020/advanced%20pandas.ipynb) |
+| **Class 21:** Joining Tables 📓 | Relational data & keys, `merge()` (`inner` / `left` / `right` / `outer`), `suffixes`, `left_on` / `right_on`, Chained merges, Checking merges with `indicator=True`, `groupby()` basics, `concat()`, Data-quality problems (🏎️ Formula 1 data) | [pandas till end.ipynb](Class%2021/pandas%20till%20end.ipynb) + [F1 data](Class%2021/F1/) |
+| **Class 22:** Advanced Pandas & Visualization 📓 | **Part A:** `groupby()` on many columns, Named `agg()`, Top-N per group, `transform()`, `cumsum()`, ⭐ `pivot_table()`, `pivot()`, ⭐ `melt()`, `crosstab()`, `pd.cut()` · **Part B:** matplotlib (Figure & Axes, line, bar, histogram, subplots, `savefig`), `pandas.plot()`, seaborn (`barplot`, `heatmap`, `boxplot`, `lineplot`) (🏎️ F1 data) | [pandas advanced and visualization.ipynb](Class%2022/pandas%20advanced%20and%20visualization.ipynb) |
 
-*(More classes will be added as the course progresses.)*
+📓 = Jupyter Notebook (see the [Notebook Guide](../Python%20Basic/Class%207/README.md)) · *(More classes will be added as the course progresses.)*
+
+> 📦 **Data classes setup:** install the libraries once (inside your virtual environment):
+> ```bash
+> pip install numpy pandas matplotlib seaborn
+> ```
+> Every notebook reads its data with a **relative path** (e.g. `'F1/races.csv'`), so open the notebook from its own folder and it will just work.
 
 ---
 
@@ -93,6 +109,25 @@ Run the file and read the output alongside the code.
 | Protected (a hint only) | `self._name` | 17 |
 | Private (hidden) | `self.__name` | 17 |
 | Getter / setter (Pythonic) | `@property` / `@name.setter` | 17 |
+
+---
+
+## 📊 Quick Reference: Pandas & Charts
+
+| Task | Code | Class |
+|---|---|---|
+| Read a file | `pd.read_csv('file.csv')`, `sep='\t'` for TSV, `encoding='latin1'` if utf-8 fails | 19–21 |
+| Explore | `df.shape`, `df.info()`, `df.describe()`, `df.head()` | 19 |
+| Select | `df['col']`, `df[['a', 'b']]`, `df.loc[rows, cols]`, `df.iloc[0:3]` | 19 |
+| Filter | `df[(df['a'] > 5) & (df['b'] == 'x')]`, `df['c'].isin([...])` | 19 |
+| Dates | `pd.to_datetime(df['col'])`, `df['col'].dt.year`, `(end - start).dt.days` | 20 |
+| Missing values | `df.isna().sum()`, `df.dropna(subset=[...])`, `df['col'].fillna(0)` | 20 |
+| Join tables | `a.merge(b, on='id', how='left')` | 21 |
+| Stack tables | `pd.concat([a, b], ignore_index=True)` | 21 |
+| Summarise | `df.groupby('a').agg(total=('c', 'sum'), avg=('c', 'mean'))` | 21–22 |
+| Summary table | `pd.pivot_table(df, index='a', columns='b', values='c', aggfunc='sum')` | 22 |
+| Wide → long | `df.melt(id_vars=[...], value_vars=[...])` | 22 |
+| Chart | `fig, ax = plt.subplots()`, `df.plot()`, `sns.barplot(data=df, x=, y=)`, `sns.heatmap(table)` | 22 |
 
 ---
 
