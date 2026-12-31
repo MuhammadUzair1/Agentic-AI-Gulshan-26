@@ -1,0 +1,10 @@
+Python was created by Guido van Rossum and first released in 1991.
+Python is famous for its simple and readable syntax.
+It is one of the most popular programming languages in the world.
+Python is used in web development, data science and automation.
+Artificial Intelligence and Machine Learning are mostly built with Python.
+Libraries like NumPy, Pandas and TensorFlow make Python very powerful.
+Many AI agents are also written in Python.
+Learning Python is the first step towards building Agentic AI.
+Practice every day and you will become a great programmer.
+Happy coding!
